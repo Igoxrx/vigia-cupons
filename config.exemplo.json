@@ -1,0 +1,52 @@
+{
+  "canais_telegram": ["LinksBrazil", "urubupromo", "doggopromos", "kandinhadaspromo", "economister"],
+  "_canais": "Perfis do X que têm canal público no Telegram. oigatuna, carpentsabs e diariogirlz só têm WhatsApp (ponto cego).",
+
+  "lista": "C:/caminho/para/lista.md",
+  "_lista": "Os itens procurados vêm da lista do /promo. Mudou a lista, o vigia acompanha.",
+
+  "lojas": {
+    "Mercado Livre": ["meli.la", "mercadolivre.com", "mercado livre", "mercadolivre"],
+    "Amazon": ["amazon.com.br", "link.amazon", "amzn.to", "amazon"],
+    "Shopee": ["shopee.com.br", "shopee"],
+    "Magalu": ["magazineluiza", "magalu", "magazine luiza"]
+  },
+
+  "ignorar": ["1REAL", "NUPAY", "primeira compra", "1ª compra", "primeiro pedido", "novos usuários", "programe e poupe", "nupay", "blackprime", "prime10", "prime15", "prime20", "membros prime", "exclusivo prime"],
+  "_ignorar": "Post com qualquer um desses textos é descartado (cupom que você não consegue usar).",
+
+  "frete_estimado": {"Ar-condicionado 12000": 100},
+  "_frete_estimado": "Frete que o post não mostra, somado ao preço antes de comparar com o preço bom. É o melhor caso (loja oficial ~R$85-100); terceiros cobram R$220-360, por isso o aviso pede para conferir.",
+  "faixa_frete": {"Ar-condicionado 12000": "R$85 a R$360"},
+  "_faixa_frete": "Só para o texto do aviso.",
+
+  "folga_preco": 1.10,
+  "_folga_preco": "Oferta de produto avisa se preço + frete <= preço bom x folga (1.10 = até 10% acima).",
+
+  "economia_minima_pct": 5,
+  "_economia_minima_pct": "Cupom solto avisa se economizar pelo menos esse % do preço bom de algum item.",
+
+  "pct_minimo_sem_limite": 10,
+  "_pct_minimo_sem_limite": "Cupom de % que não diz o limite: avisa se for desse % para cima (o limite real varia de R$50 a R$200+; ELETROTECHML era R$200).",
+
+  "categorias_fora": ["SAUDE", "VEIC", "OBRA", "MODA", "BELEZA", "PET", "FASHION", "BEBE", "MERCADO", "SUPER", "LIVRO", "PERFUME"],
+  "categorias_boas": ["ELETRO", "TECH", "CLIMA", "CASA", "SITE"],
+  "_categorias_boas": "Código com um desses pedaços aparece primeiro no aviso (combina com ar-condicionado).",
+  "_categorias_fora": "Cupom cujo código tem um desses pedaços é de categoria que não serve para os itens da lista.",
+
+  "pix_economia_minima": 200,
+  "_pix_economia_minima": "Cupom só de Pix avisa se economizar pelo menos isso (diferença entre cartão e Pix).",
+
+  "ntfy_direto": true,
+  "_ntfy_direto": "false = o vigia só grava em alertas.jsonl; uma sessão do Claude testa no carrinho e avisa pelo avisar.py só se for ótima oferta. true = avisa direto, sem teste.",
+
+  "item_comparador": "Ar-condicionado 12000",
+  "_item_comparador": "Item da lista cujo preço bom vale para o cupom + aparelho do Comparador-AC (ofertas_lojas.json).",
+  "ofertas_max_horas": 3,
+  "ignorar_pct_sem_limite": false,
+  "_ignorar_pct_sem_limite": "true = cupom de % só conta se o post mostrar o limite. false = cupom de % sem limite escrito conta o % cheio (se tiver pelo menos pct_minimo_sem_limite), limitado por limite_presumido quando não for null.",
+  "limite_presumido": null,
+
+  "ntfy_servidor": "https://ntfy.sh",
+  "dias_lembrar_codigo": 2
+}

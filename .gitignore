@@ -1,0 +1,9 @@
+.env
+config.json
+lista.md
+estado.json
+alertas.jsonl
+*.log
+__pycache__/
+LEIA-ME.md
+.claude/
